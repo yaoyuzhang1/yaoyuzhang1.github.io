@@ -13,7 +13,7 @@ body_class: "site-surface academic-surface home-surface"
   <figure class="home-portrait">
     <img src="{{ '/images/head.jpg' | relative_url }}" width="295" height="413" alt="Portrait of Yaoyu Zhang">
   </figure>
-  <p class="home-hero__bio">I am a Tenure-track Associate Professor at the Institute of Natural Sciences and School of Mathematical Sciences of Shanghai Jiao Tong University. I earned my Bachelor's degree in Physics (minor in mathematics) in 2012, and Ph.D. in Mathematics in 2016 from Shanghai Jiao Tong University adviced by David Cai and Douglas Zhou. From 2016 to 2020, I conducted postdoctoral research at New York University Abu Dhabi &amp; Courant Institute, as well as the Institute for Advanced Study in Princeton. My research focuses on the theoretical foundation of deep learning, particularly the nonlinear training dynamics and condensation phenomenon of deep learning.</p>
+  <p class="home-hero__bio">I am a tenure-track Associate Professor at the Institute of Natural Sciences and the School of Mathematical Sciences at Shanghai Jiao Tong University. I received my B.S. in Applied Physics, with a minor in Applied Mathematics, in 2012 and my Ph.D. in Applied Mathematics in 2016, both from Shanghai Jiao Tong University. My doctoral advisors were David Cai and Douglas Zhou. From 2016 to 2020, I conducted postdoctoral research at New York University Abu Dhabi, the Courant Institute of Mathematical Sciences at New York University, and the Institute for Advanced Study in Princeton. My research focuses on the theoretical foundations of deep learning, particularly nonlinear training dynamics and the condensation phenomenon.</p>
   <nav class="home-actions" aria-label="Profile links">
     <a href="mailto:zhyy.sjtu@sjtu.edu.cn">Email</a>
     <a href="{{ '/file/CV.pdf' | relative_url }}">My CV</a>
@@ -34,9 +34,10 @@ body_class: "site-surface academic-surface home-surface"
         <li>Nonlinear training dynamics and implicit bias</li>
         <li>Condensation phenomenon and theory</li>
         <li>Loss landscape structure</li>
+        <li>Optimization dynamics</li>
       </ul>
     </div>
-    <p class="home-research__statement">My research focuses on the theoretical foundation of deep learning. Since 2020, I have been particularly interested in analyzing the nonlinear training dynamics of neural networks, with a focus on the condensation phenomenon. We have made exciting progress in recent years, including identifying the dynamical regime of condensation, proving condensation at the initial training stage, discovering condensed critical points and manifolds (Embedding Principle), revealing condensation dynamics near the global minima, and quantifying the enhancement of sample efficiency through condensation (Optimistic Estimate). I am expecting to establish a unified theory of condensation in the coming years.</p>
+    <p class="home-research__statement">My research studies the theoretical foundations of deep learning through nonlinear training dynamics. A central focus is the condensation phenomenon, in which neurons in the same layer become aligned during training. Our work examines the regimes and early stages of condensation, loss landscape structure through the Embedding Principle, and sample efficiency through the Optimistic Estimate. Recent projects also investigate optimization dynamics, including loss spikes in Adam and convergence on degenerate objectives. My goal is to develop a more unified understanding of how training dynamics shape the solutions learned by neural networks.</p>
   </div>
 </section>
 
@@ -95,13 +96,17 @@ body_class: "site-surface academic-surface home-surface"
       {% include condensation-overview.html %}
     </figure>
     <div class="home-program__copy">
-      <p>An overview of our research efforts and future directions in understanding the condensation phenomenon of deep learning. By advancing our current research program, we anticipate developing a novel framework that establishes a rigorous mathematical foundation for deep learning. See <a href="{{ '/publications/' | relative_url }}">Publications</a> for details.</p>
+      <p>An overview of our research on condensation, from dynamical regimes and loss landscape structure to sample efficiency, implicit bias, and language models. These connections guide our ongoing work toward a more unified theory of neural network training. See <a href="{{ '/publications/' | relative_url }}">Publications</a> for details.</p>
     </div>
   </article>
 
   <div class="home-materials__grid">
     <article class="home-resource home-resource--course">
-      <h3>Short Course</h3>
+      <h3>Short Courses</h3>
+      <p><strong>Towards a Mathematical Foundation of Deep Learning: From Phenomena to Theory.</strong> (<a href="https://tianyuanmc.jlu.edu.cn/info/1009/3436.htm">web</a>)</p>
+      <p>Tianyuan Mathematical Center in Northeast China, Jilin University, Changchun, China, Sep. 13-15, 2026.</p>
+      <p><strong>深度学习的数学基础（从现象到理论）</strong> (<a href="https://math.xtu.edu.cn/info/1059/5498.htm">web</a>)</p>
+      <p>Graduate Summer School, Xiangtan University, Xiangtan, China, Jul. 13-17, 2026.</p>
       <p><strong>Precourse Lecture at MLPDES25:</strong></p>
       <p>The condensation phenomenon of Deep Neural Networks (<a href="https://mod.fau.eu/wp-content/uploads/FAUMoD_MLPDES25_slides_zhangY_29apr2025.pdf">slides</a>, <a href="https://vp-cdn-balance.rrze.uni-erlangen.de/symlinks/bb5607d0-a8d3-41b1-b48e-4d06b1275b34.m4v">video</a>)</p>
       <p><strong>Towards a Mathematical Foundation of Deep Learning: From Phenomena to Theory.</strong> (<a href="https://mod.fau.eu/fau-mod-course-towards-a-mathematical-foundation-of-deep-learning-from-phenomena-to-theory/">web</a>)</p>
@@ -118,8 +123,9 @@ body_class: "site-surface academic-surface home-surface"
 
     <div class="home-materials__side">
       <article class="home-resource">
-        <h3>Presentations</h3>
+        <h3>Selected Presentations</h3>
         <ul class="home-presentation-list">
+          <li><strong>Towards the Foundation of Deep Learning.</strong> XAGI 2026, Physics of Deep Learning session, Beijing, China, Oct. 18, 2026. (<a href="https://www.x-agi.cc/schedule/">web</a>)</li>
           <li><strong>The Condensation Phenomenon of Deep Neural Networks.</strong> MaD Seminar, New York University, U.S.A., Feb. 13, 2025. (<a href="{{ '/file/Lectures/condensation_courant_0213.pdf' | relative_url }}">slides</a>)</li>
           <li><strong>Optimistic Sample Size Estimate for Deep Neural Networks.</strong> One World Seminar Series on the Mathematics of Machine Learning, Oct. 9, 2024. (<a href="{{ '/file/Lectures/Optimistic%20estimate.pdf' | relative_url }}">slides</a>, <a href="https://youtu.be/s2jNsXmga6A">video</a>)</li>
           <li><strong>Embedding Principle of Loss Landscape of Deep Neural Networks.</strong> Online, 机器学习联合研讨计划, Oct. 16, 2021. (<a href="{{ '/file/Lectures/E-Principle_slides.pdf' | relative_url }}">slides</a>, <a href="https://www.bilibili.com/video/BV1x44y1x7Qg">video</a>)</li>
@@ -129,39 +135,11 @@ body_class: "site-surface academic-surface home-surface"
 
       <article class="home-resource home-resource--textbook">
         <h3>Textbook</h3>
-        <p><strong>深度学习现象导论（Introduction to Deep Learning Phenomena）</strong></p>
-        <p><a href="{{ '/file/Lectures/Intro_DL_Phenomena.pdf' | relative_url }}">Chinese version</a> · <a href="https://github.com/xuzhiqin1990/understanding_dl">Git Repo</a> · <a href="https://book.douban.com/subject/38376760/">Douban</a></p>
+        <p><strong>深度学习现象导论：从感知机到大模型</strong><br>Deep Learning Phenomena: From Perceptrons to Large Models</p>
+        <p>Zhi-Qin John Xu (许志钦) and Yaoyu Zhang (张耀宇). Publishing House of Electronics Industry (电子工业出版社), 2026. In Chinese.</p>
+        <p><a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/u23/xubooken.pdf">English PDF</a> · <a href="{{ '/file/Lectures/Intro_DL_Phenomena.pdf' | relative_url }}">Chinese lecture notes (2025)</a> · <a href="https://github.com/xuzhiqin1990/understanding_dl">Git Repo</a> · <a href="https://book.douban.com/subject/38376760/">Douban</a></p>
       </article>
     </div>
-  </div>
-</section>
-
-<section class="home-section home-writing" aria-labelledby="writing-title">
-  <header class="home-section__header home-section__header--with-link">
-    <div>
-      <p class="home-eyebrow">Blogs</p>
-      <h2 id="writing-title">Latest Writing</h2>
-    </div>
-    <a class="home-text-link" href="{{ '/blogs/' | relative_url }}">All articles <span aria-hidden="true">→</span></a>
-  </header>
-
-  <div class="home-writing__grid">
-    <article class="home-writing__card home-writing__card--featured">
-      <a href="{{ '/blogs/evolution-of-understanding.html' | relative_url }}">
-        <p class="home-writing__meta">理解与科学</p>
-        <h3>理解——预测的终极武器</h3>
-        <p>从路线与地图的隐喻出发，讨论理解为何昂贵、何时值得，以及科学如何成为共同体的制度化理解。</p>
-        <span>阅读全文 <span aria-hidden="true">→</span></span>
-      </a>
-    </article>
-    <article class="home-writing__card">
-      <a href="{{ '/blogs/supercortex.html' | relative_url }}">
-        <p class="home-writing__meta">AI × 个体</p>
-        <h3>大模型如何成为 Supercortex</h3>
-        <p>当文明尺度的能力进入每一个人的手中，个体的可能性空间会如何展开？</p>
-        <span>阅读全文 <span aria-hidden="true">→</span></span>
-      </a>
-    </article>
   </div>
 </section>
 

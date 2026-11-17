@@ -1,0 +1,2 @@
+# Preserve binary PDF streams when checking out or committing documents.
+*.pdf binary
