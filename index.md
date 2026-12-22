@@ -108,7 +108,7 @@ body_class: "site-surface academic-surface home-surface"
       <p><strong>深度学习的数学基础（从现象到理论）</strong> (<a href="https://math.xtu.edu.cn/info/1059/5498.htm">web</a>)</p>
       <p>Graduate Summer School, Xiangtan University, Xiangtan, China, Jul. 13-17, 2026.</p>
       <p><strong>Precourse Lecture at MLPDES25:</strong></p>
-      <p>The condensation phenomenon of Deep Neural Networks (<a href="https://mod.fau.eu/wp-content/uploads/FAUMoD_MLPDES25_slides_zhangY_29apr2025.pdf">slides</a>, <a href="https://vp-cdn-balance.rrze.uni-erlangen.de/symlinks/bb5607d0-a8d3-41b1-b48e-4d06b1275b34.m4v">video</a>)</p>
+      <p>The condensation phenomenon of Deep Neural Networks (<a href="{{ '/file/Lectures/MLPDES25_Condensation.pdf' | relative_url }}">slides</a>, <a href="https://www.fau.tv/clip/id/57536">video</a>)</p>
       <p><strong>Towards a Mathematical Foundation of Deep Learning: From Phenomena to Theory.</strong> (<a href="https://mod.fau.eu/fau-mod-course-towards-a-mathematical-foundation-of-deep-learning-from-phenomena-to-theory/">web</a>)</p>
       <p>FAU MoD Course, Friedrich-Alexander-Universität Erlangen-Nürnberg, Germany, May 2-8, 2025.</p>
       <p class="home-resource__label">Session titles:</p>
@@ -137,7 +137,7 @@ body_class: "site-surface academic-surface home-surface"
         <h3>Textbook</h3>
         <p><strong>深度学习现象导论：从感知机到大模型</strong><br>Deep Learning Phenomena: From Perceptrons to Large Models</p>
         <p>Zhi-Qin John Xu (许志钦) and Yaoyu Zhang (张耀宇). Publishing House of Electronics Industry (电子工业出版社), 2026. In Chinese.</p>
-        <p><a href="{{ '/file/Lectures/Intro_DL_Phenomena_EN.pdf' | relative_url }}">English PDF</a> · <a href="{{ '/file/Lectures/Intro_DL_Phenomena.pdf' | relative_url }}">Chinese lecture notes (2025)</a> · <a href="https://github.com/xuzhiqin1990/understanding_dl">Git Repo</a> · <a href="https://book.douban.com/subject/38376760/">Douban</a></p>
+        <p><a href="{{ '/file/Lectures/Intro_DL_Phenomena_EN.pdf' | relative_url }}">English PDF</a> · <a href="{{ '/file/Lectures/Intro_DL_Phenomena.pdf' | relative_url }}">Chinese PDF (2026 preprint)</a> · <a href="https://github.com/xuzhiqin1990/understanding_dl">Git Repo</a> · <a href="https://book.douban.com/subject/38376760/">Douban</a></p>
       </article>
     </div>
   </div>
