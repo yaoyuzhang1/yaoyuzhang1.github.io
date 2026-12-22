@@ -137,7 +137,7 @@ body_class: "site-surface academic-surface home-surface"
         <h3>Textbook</h3>
         <p><strong>深度学习现象导论：从感知机到大模型</strong><br>Deep Learning Phenomena: From Perceptrons to Large Models</p>
         <p>Zhi-Qin John Xu (许志钦) and Yaoyu Zhang (张耀宇). Publishing House of Electronics Industry (电子工业出版社), 2026. In Chinese.</p>
-        <p><a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/u23/xubooken.pdf">English PDF</a> · <a href="{{ '/file/Lectures/Intro_DL_Phenomena.pdf' | relative_url }}">Chinese lecture notes (2025)</a> · <a href="https://github.com/xuzhiqin1990/understanding_dl">Git Repo</a> · <a href="https://book.douban.com/subject/38376760/">Douban</a></p>
+        <p><a href="{{ '/file/Lectures/Intro_DL_Phenomena_EN.pdf' | relative_url }}">English PDF</a> · <a href="{{ '/file/Lectures/Intro_DL_Phenomena.pdf' | relative_url }}">Chinese lecture notes (2025)</a> · <a href="https://github.com/xuzhiqin1990/understanding_dl">Git Repo</a> · <a href="https://book.douban.com/subject/38376760/">Douban</a></p>
       </article>
     </div>
   </div>
